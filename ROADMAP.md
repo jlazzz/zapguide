@@ -46,9 +46,11 @@ Done when: programs are ready before air time and the disk stays under budget.
 
 ## Phase 3.5: Listings for mainstream titles (2–3 weeks)
 
-- [ ] TMDB adapter: trending, top-rated, new premieres, trailers, watch providers by region
-- [ ] Watchmode adapter for deep links (cached, refreshed daily)
-- [ ] Ratings from IMDb datasets / OMDb
+- [ ] TMDB adapter: catalogue, new premieres, trailers, watch providers by region
+- [ ] IMDb datasets import (ratings + vote counts), refreshed weekly
+- [ ] Wikidata awards and festival import
+- [ ] Discovery score (quality × obscurity × variety)
+- [ ] Optional Watchmode adapter for deep links (cached, refreshed daily)
 - [ ] Preview card renderer: poster, rating, "Streaming on X", QR code
 - [ ] Scheduler: preview slots between programs, plus a "Premieres" channel
 - [ ] Region setting and API-key setup (listings off when no key)

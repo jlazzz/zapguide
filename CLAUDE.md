@@ -30,7 +30,9 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design and [ROADMAP.md](ROADMAP.m
 - Never trim, splice or overlay CC-ND works. Format conversion is fine.
 - CC-BY items show attribution in the guide description.
 - **Never download from YouTube or streaming services.** Trailers play only as official embeds (YouTube IFrame player) in our own clients.
-- **No scraping sites whose terms forbid it** (e.g. Rotten Tomatoes). Use APIs and published datasets: TMDB, Trakt, Watchmode, IMDb datasets, OMDb.
+- **No scraping sites whose terms forbid it** (e.g. Rotten Tomatoes).
+- **Listing data sources:** TMDB (catalogue, trailers, where-to-watch), IMDb datasets (ratings + vote counts for hidden-gem scoring), Wikidata (awards, festivals). Watchmode is optional, only for deep links. OMDb is not used.
+- **Product priority: surface great things people haven't heard of.** Rank by quality *and* obscurity, not popularity alone.
 - Show required attribution (TMDB logo, JustWatch for provider data).
 - API keys belong to each install (user's own free key), never committed or shared.
 - Be a polite client: respect rate limits, generic User-Agent, back off on errors.

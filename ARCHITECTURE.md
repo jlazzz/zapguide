@@ -22,19 +22,40 @@ Listing APIs ──┘                                          │
 | | Playable | Listing |
 |---|---|---|
 | What | Public domain, Creative Commons | Any other title (new, top-rated, mainstream) |
-| Sources | archive.org, NASA, Blender Studio, LoC, PeerTube | TMDB, Trakt, Watchmode, IMDb datasets, OMDb |
+| Sources | archive.org, NASA, Blender Studio, LoC, PeerTube | TMDB, IMDb datasets, Wikidata; Watchmode optional |
 | Downloaded | Yes, just in time | **Never** |
 | On air | The program itself | Trailer + "Watch on Netflix" card with link and QR code |
 | Guide slot | Real runtime | Short "Preview" slot (trailer length, ~2–5 min) |
 
 **Why short slots for listings:** an hour-long slot that only loops a trailer would feel dead. Listings air like cable promos between programs, plus one dedicated "Premieres" channel that runs them back to back.
 
+## Listing data sources
+
+| Source | Used for | Cost / terms |
+|---|---|---|
+| **TMDB** | Backbone: titles, artwork, genres, country, language, trailers, where-to-watch per region (JustWatch data), new premieres | Free key per install, non-commercial, logo attribution |
+| **IMDb datasets** | Ratings with vote counts. Vote count is the obscurity signal. | Free TSV dumps, personal non-commercial use. Each install downloads its own copy. |
+| **Wikidata** | Festival awards and selections (Cannes, Sundance, Berlin, TIFF), Oscars, critics' lists | Free, CC0, no key |
+| **Watchmode** (optional) | Deep links that open the title in the streaming app | Free tier ~1,000 calls/month. Without it, links go to TMDB's watch page. |
+
+Not used: OMDb (paid key, adds only Rotten Tomatoes scores), Rotten Tomatoes (no API, scraping forbidden).
+
+## Discovery score
+
+The goal is great things people haven't heard of. Each listing gets a score from:
+
+- **Quality:** IMDb rating (with enough votes to be reliable), awards and festival selections
+- **Obscurity:** fewer votes and lower TMDB popularity score higher
+- **Variety:** the scheduler penalises repeating the same country, decade or genre back to back
+
+Example "hidden gem" filter: IMDb ≥ 7.5, 1,000–30,000 votes, or any festival award winner.
+
 ## Components
 
 | Component | Job |
 |---|---|
 | **Free-source adapters** | One per source (archive.org first). Metadata, files, licence. |
-| **Listing adapters** | TMDB (trending, top-rated, premieres, trailers, watch providers by region), Watchmode (deep links), Trakt and IMDb datasets (popularity, ratings). Metadata only. |
+| **Listing adapters** | TMDB (catalogue, premieres, trailers, watch providers by region), IMDb datasets (ratings and vote counts), Wikidata (awards, festival selections). Watchmode optional for deep links. Metadata only. |
 | **Catalogue** | SQLite + FTS5. Items with `kind: playable | listing`, genres, artwork, ratings, licence, provenance, providers per region. |
 | **Channel generator** | YAML templates → channels by querying the catalogue. A template can mix playable programs and listing previews. |
 | **Scheduler** | Deterministic, seeded. 48 h guide aligned to :00 and :30. Fills gaps with shorts and listing previews. Prefers cached items. |
