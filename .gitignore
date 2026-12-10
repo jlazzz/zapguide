@@ -1,0 +1,33 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data and media cache (never commit content)
+data/
+cache/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.ts
+*.m4v
+*.mp3
+*.flac
+*.ogg
+*.srt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
