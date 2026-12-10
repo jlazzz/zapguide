@@ -43,3 +43,8 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the design, [ROADMAP.md](ROADMAP.md) 
 - Channel templates live in YAML and ship with the project.
 - The scheduler is deterministic: same seed and catalogue give the same guide.
 - Never commit media, cache folders, `.env` or API keys.
+
+<!-- claude-reflect: learned rules (saved from the band; edit freely) -->
+## Learned rules
+- Use the GitHub noreply address (38265364+jlazzz@users.noreply.github.com) as the git commit author email for commits in this repository.
+<!-- end claude-reflect -->
