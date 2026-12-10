@@ -14,5 +14,5 @@ Only the latest release and `main` get security fixes.
 
 ## Scope notes
 
-- Televerse is meant to run on a home network. Exposing it to the internet is at your own risk; put it behind a reverse proxy with authentication.
+- ZapGuide is meant to run on a home network. Exposing it to the internet is at your own risk; put it behind a reverse proxy with authentication.
 - Never commit API keys. Report any key found in the history so it can be revoked.

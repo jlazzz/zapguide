@@ -67,7 +67,7 @@ Example "hidden gem" filter: IMDb ≥ 7.5, 1,000–30,000 votes, or any festival
 ## Key flow: a playable program that isn't downloaded yet
 
 1. The scheduler puts item 123 on Channel 4 at 21:00.
-2. The playout adapter writes a Remote Stream entry: `url: http://televerse:8080/item/123` plus duration.
+2. The playout adapter writes a Remote Stream entry: `url: http://zapguide:8080/item/123` plus duration.
 3. ErsatzTV shows it in the guide right away.
 4. Around 19:00 the cache manager downloads and prepares the file.
 5. At 21:00 the proxy serves the local file. Fallbacks: stream from source, then slate.
@@ -91,7 +91,7 @@ Set once at install (default: detected from the server's locale, editable in set
 
 `docker compose up` starts:
 
-- `televerse`: Python app (adapters, catalogue, scheduler, cache, proxy, preview renderer, web UI)
+- `zapguide`: Python app (adapters, catalogue, scheduler, cache, proxy, preview renderer, web UI)
 - `ersatztv`: playout
 
 Volumes: `data/` (SQLite, config), `cache/` (media, disk budget).

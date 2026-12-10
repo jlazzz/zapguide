@@ -1,4 +1,4 @@
-# Televerse
+# ZapGuide
 
 Self-hosted "cable TV". Users turn it on, flip channels, and discover things to watch without choosing. Channels mix free content we can play (public domain, Creative Commons) with mainstream titles we only list (top-rated and newly premiering shows and films), which play a trailer and say where to stream them.
 

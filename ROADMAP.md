@@ -16,7 +16,7 @@ Goal: decide whether flipping through public-domain channels feels like TV befor
 
 ## Phase 1: Catalogue and archive.org adapter (2–3 weeks)
 
-- [ ] Repo skeleton, Docker Compose with `televerse` + `ersatztv`
+- [ ] Repo skeleton, Docker Compose with `zapguide` + `ersatztv`
 - [ ] SQLite schema: items, files, licences, genres, artwork, provenance
 - [ ] archive.org adapter: search collections, pull metadata, durations, file lists
 - [ ] Metadata cleanup and a quality score (bad titles, wrong durations, poor rips)
