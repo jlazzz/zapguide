@@ -2,7 +2,7 @@
 
 Self-hosted "cable TV". Users turn it on, flip channels, and discover things to watch without choosing. Channels mix free content we can play (public domain, Creative Commons) with mainstream titles we only list (top-rated and newly premiering shows and films), which play a trailer and say where to stream them.
 
-See [ARCHITECTURE.md](ARCHITECTURE.md) for the design and [ROADMAP.md](ROADMAP.md) for phases and current status.
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the design, [ROADMAP.md](ROADMAP.md) for phases and status, and [CHANNELS.md](CHANNELS.md) for the default lineup.
 
 ## How to respond
 
